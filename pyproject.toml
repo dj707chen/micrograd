@@ -1,0 +1,33 @@
+[project]
+name = "micrograd"
+version = "0.1.0"
+description = "A tiny scalar-valued autograd engine with a small PyTorch-like neural network library on top."
+authors = [
+    {name = "Andrej Karpathy", email = "andrej.karpathy@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.0",
+    "scikit-learn>=1.8.0",
+    "torch>=2.9.1",
+]
+
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["micrograd"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
