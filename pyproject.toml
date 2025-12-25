@@ -29,5 +29,6 @@ packages = ["micrograd"]
 
 [dependency-groups]
 dev = [
+    "nbconvert>=7.16.6",
     "pytest>=9.0.2",
 ]
