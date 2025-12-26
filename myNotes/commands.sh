@@ -22,3 +22,8 @@ pip install -e .
 # Run tests to verify everything is set up correctly
 pip install pytest
 python -m pytest
+
+# Run Jupyter Notebook (if needed)
+# Follow /myNotes/running_notebooks_outside_vscode.md
+uv add --dev jupyter
+uv run jupyter notebook demo.ipynb

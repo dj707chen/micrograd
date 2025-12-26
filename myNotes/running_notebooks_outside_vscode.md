@@ -1,5 +1,8 @@
 # Running Jupyter Notebooks Outside VS Code
 
+AI generated for prompt: how can I run demo.ipynb outside of vs code?
+
+
 There are several ways to run the demo.ipynb notebook outside of VS Code:
 
 ## 1. Using Jupyter Notebook (Browser-based)
